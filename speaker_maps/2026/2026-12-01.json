@@ -1,0 +1,71 @@
+{
+ "meeting": "2026-12-01",
+ "chair": "Earl Funk",
+ "speakers": [
+  {
+   "label": "A",
+   "person": "Earl Funk",
+   "role": "mayor",
+   "title": "Mayor",
+   "chairs": true,
+   "confidence": "high",
+   "evidence": "Calls the meeting to order (00:00:00), runs the agenda, hands the floor to councillors and staff by name and calls every vote; everyone addresses him as 'Mr. Mayor'. AssemblyAI agrees.",
+   "notes": "The 00:06:57 City Manager turn ends with a stray 'Thank' that is the start of the chair's 'Thank you, Mr. Warkentin' (00:12:20)."
+  },
+  {
+   "label": "B",
+   "person": "Bill Hiebert",
+   "role": "councillor",
+   "title": "Councillor",
+   "confidence": "high",
+   "evidence": "Agenda item 2 'Opening - Councillor Bill Hiebert'; the chair gives 'the opening to Councillor Bill Hiebert' (00:00:00), B gives it (00:00:08) and the chair replies 'Thank you, Councillor Hiebert' (00:04:53). At 00:28:25 B corrects 'my councillor partner' (F, the mover) on the school's name, after the chair said 'Councillor Hiebert ... seconded by Councillor Hiebert' (00:27:36-00:27:43), so B is the other Hiebert from F. pitch checked (opening) and (pitch checked) (00:28:25), above F's (pitch checked), as at the 2026-11-03 oaths and on 2026-11-17 (Bill higher than Jake). AssemblyAI agrees."
+  },
+  {
+   "label": "C",
+   "person": "Troy Warkentin",
+   "role": "staff",
+   "title": "City Manager",
+   "confidence": "high",
+   "evidence": "The chair asks 'Mr. Warkentin, could you please introduce this file?' (00:06:53, 00:17:52 end of turn, 00:24:17 end of turn) and C introduces the file each time (00:06:57, 00:20:56) or refers it to Mr. Thiessen (00:25:13); the chair thanks 'Mr. Warkentin' (00:12:20, 00:21:56); the Deputy Mayor thanks 'the city manager for the thorough explanation' (00:12:36). AssemblyAI agrees.",
+   "notes": "The 00:06:57 turn contains 'Thank you, Your Worship. Thank you, Brian. Thank you, Your Worship.' in the middle of a sentence: YouTube heard nothing there (known AssemblyAI phantom). The 00:23:45 turn ends with a stray 'I' that starts F's next sentence ('I understand that')."
+  },
+  {
+   "label": "D",
+   "person": "Susan Penner",
+   "role": "councillor",
+   "title": "Councillor",
+   "confidence": "high",
+   "evidence": "The chair calls 'Councillor Penner - I mean, Deputy Mayor Penner, sorry' (00:12:20) and D moves 'Motion to object' and speaks first as mover (00:12:36); the chair replies 'Thank you, Deputy' (00:14:17); D gives the mover's closing (00:17:11). Susan Penner is the Deputy Mayor ('Deputy Mayor Susan Penner', chair at the 2026-11-03 inaugural meeting, 00:29:20). Woman's voice: 186, 180 and (pitch checked) at 00:12:36, 00:17:11 and 00:29:19; the other Penner (E) is (pitch checked). AssemblyAI agrees.",
+   "notes": "She is Deputy Mayor this term; the title stays 'Councillor' because she does not chair this meeting."
+  },
+  {
+   "label": "E",
+   "person": "Damian Penner",
+   "role": "councillor",
+   "title": "Councillor",
+   "confidence": "high",
+   "evidence": "The other Councillor Penner: seconder of the Deputy Mayor's motion ('seconded by Councillor Penner', 00:12:31), then E speaks second and says 'I agree with Councillor Penner' (00:14:20); Councillor Hiebert (F) agrees 'with Deputy Mayor Penner and also with Councillor Penner' (00:15:52); the chair says 'I love your comments, Councillor Penner, about we can only grow up so long' (00:17:52), which is E's point at 00:14:20. The chair's 'Councillor Penner?' precedes E's motion and mover's speech on August Cove (00:22:04, 00:22:08) and E gives the mover's closing 'Nothing further' (00:24:16); F says 'Further to what Councillor Penner said' (00:22:53). Man's voice, (pitch checked) at 00:14:20, 00:22:08 and 00:28:50; Susan Penner is D. AssemblyAI agrees."
+  },
+  {
+   "label": "F",
+   "person": "Jake Hiebert",
+   "role": "councillor",
+   "title": "Councillor",
+   "confidence": "high",
+   "evidence": "A Councillor Hiebert: the chair's 'Councillor Hiebert' precedes F's 'Motion to approve' (00:27:42) and F speaks first as mover (00:27:46), 'seconded by Councillor Hiebert'; the seconder B (Bill Hiebert, named in full by the chair for the opening) then corrects 'my councillor partner' (00:28:25), so F is the other Hiebert. Seconder of the August Cove motion ('Second by Councillor Hiebert', 00:22:05) and F speaks second on it (00:22:53). pitch checked at 00:15:52, 00:22:53 and 00:27:46, below B's (pitch checked) (Jake reads lower than Bill this term). AssemblyAI agrees.",
+   "notes": "At 00:15:49 the transcript has the chair say 'Go ahead, Councillor Hughes' before F speaks; there is no Councillor Hughes and YouTube heard only 'councillor'."
+  },
+  {
+   "label": "G",
+   "person": "Adam Thiessen",
+   "role": "staff",
+   "title": "Director of Corporate Services",
+   "confidence": "high",
+   "evidence": "The City Manager says 'I will refer this to Mr. Thiessen for introduction' (00:25:13) and G introduces By-law 2288 and gives administration's recommendation (00:25:21); G answers the chair's clarification with 'Perfect' (00:27:35). Adam Thiessen is the only Thiessen on staff (Director of Corporate Services in the 2026-11-03 inaugural minutes). AssemblyAI agrees."
+  }
+ ],
+ "turn_overrides": [],
+ "turn_splits": [],
+ "summary": "Short regular meeting (31 min), Councillor Falk excused, no hearings or delegations. Every voice is solid: the chair names Bill Hiebert in full for the opening, which fixes which Hiebert is which, and the two Penners are a woman's and a man's voice with the chair calling one 'Deputy Mayor Penner'. Councillor Carlos seconds several motions but never speaks. Two single stray words sit on the wrong turn (a 'Thank' and an 'I' at the ends of City Manager turns). Minutes not yet available to check movers.",
+ "transcript": "transcripts/2026/2026-12-01.txt"
+}

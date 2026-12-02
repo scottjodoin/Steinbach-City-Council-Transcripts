@@ -2,6 +2,16 @@
 
 Corrections and releases, newest first. Each release is a dated version you can cite.
 
+## 2026-12-02
+
+- Added the December 1, 2026 regular meeting (46 lines, all high confidence). The chair names Councillor Bill
+  Hiebert in full for the opening and calls on "Deputy Mayor Penner", which settles which Hiebert and which Penner
+  is which. Councillor Carlos seconds motions but does not speak; Councillor Falk was excused. The minutes are not
+  posted yet, so movers and seconders have not been checked against them.
+- One name in this transcript is doubtful: at 00:15:49 the chair is transcribed as saying "Councillor Hughes" before
+  Councillor Jake Hiebert speaks. There is no Councillor Hughes; YouTube's captions heard only "councillor".
+- `meetings.csv`: package link added for November 17, 2026.
+
 ## 2026-11-18
 
 - Added the November 17, 2026 regular meeting (121 lines: 81.0% high, 15.7% medium, 3.3% low confidence).
